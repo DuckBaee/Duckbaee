@@ -4,14 +4,14 @@
 
 ### Game Client Programmer · Unity 6 / C#
 
-**빠른 프로토타이핑 · 책임 분리 아키텍처 · 팀 개발 환경 개선으로 손맛을 구현하는 게임플레이 프로그래머**
+**직접 플레이하며 찾은 재미의 문제를, 실제 구현으로 설득하는 게임플레이 프로그래머**
 
 `Unity 6` `C#` `KCC` `URP` `FMOD` `Cinemachine` `Unity Behavior` `UI Toolkit` `C# Socket` `SQLite`
 
 <br>
 
 [![Web Portfolio](https://img.shields.io/badge/Web_Portfolio-duckbaee.github.io%2FPortfolio-111317?style=for-the-badge)](https://duckbaee.github.io/Portfolio)
-[![Portfolio PDF](https://img.shields.io/badge/Portfolio_PDF-View-1d4ed8?style=for-the-badge)](https://duckbaee.github.io/Portfolio/assets/pdf/HanJonghun_Gameplay_Portfolio.pdf)
+[![Portfolio PDF](https://img.shields.io/badge/Portfolio_PDF_(19p)-View-15803d?style=for-the-badge)](https://duckbaee.github.io/Portfolio/assets/pdf/HanJonghun_Gameplay_Portfolio.pdf)
 [![Resume PDF](https://img.shields.io/badge/Resume-View-4b5162?style=for-the-badge)](https://duckbaee.github.io/Portfolio/assets/pdf/HanJonghun_Resume.pdf)
 [![DISTORIA STOVE](https://img.shields.io/badge/DISTORIA-STOVE_Store-ea580c?style=for-the-badge)](https://store.onstove.com/games/102916)
 
@@ -142,7 +142,7 @@
 Web Portfolio (duckbaee.github.io/Portfolio)
   ↓  15초 요약 · 프로젝트 필터 · P-A-S-M 상세 · 개조식 개발기
 Portfolio PDF & Resume
-  ↓  26장 아키텍처 다이어그램 · Unity 6 프로파일링 실측
+  ↓  19장 핵심 압축 아키텍처 다이어그램 · Unity 6 프로파일링 실측
 Project Code Repositories
   ↓  문제 의도 → Evolution → Source Code 라인 딥링크 → Git History
 ```
